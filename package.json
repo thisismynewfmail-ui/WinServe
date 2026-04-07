@@ -1,0 +1,16 @@
+{
+  "name": "winserve",
+  "version": "1.0.0",
+  "description": "One-click Windows web server with GoDaddy DNS integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "deploy": "powershell -ExecutionPolicy Bypass -File deploy.ps1"
+  },
+  "keywords": ["server", "windows", "godaddy", "dns", "deploy"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "morgan": "^1.10.0"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+winserve.log
+*.log
+.env

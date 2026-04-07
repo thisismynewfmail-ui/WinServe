@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate — WinServe Organization</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Site config injected by server -->
+    <script>window.__SITE_CONFIG__ = {{SITE_CONFIG}};</script>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo" id="nav-logo">WinServe Organization</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#donate">Donate</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 id="hero-title">Making a Difference Together</h1>
+            <p id="hero-description">Your generous donations help us continue our mission to support communities in need.</p>
+            <a href="#donate" class="btn btn-primary btn-lg">Donate Now</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Our Mission</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">&#9829;</div>
+                    <h3>Our Purpose</h3>
+                    <p>We are dedicated to creating positive change in communities worldwide. Every action we take is guided by compassion and a commitment to making the world a better place.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">&#9733;</div>
+                    <h3>Our Vision</h3>
+                    <p>A world where every person has access to the resources and support they need to thrive. Together, we can build stronger, more resilient communities.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">&#10003;</div>
+                    <h3>Our Promise</h3>
+                    <p>100% of your donation goes directly toward our programs. We maintain full transparency and accountability in everything we do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section class="section section-alt" id="donate">
+        <div class="container">
+            <h2 class="section-title">Make a Donation</h2>
+            <p class="section-subtitle">Choose an amount below or enter a custom amount. Every contribution makes a difference.</p>
+
+            <div class="donate-box">
+                <div class="amount-grid" id="amount-grid">
+                    <!-- Populated by JavaScript from config -->
+                </div>
+
+                <div class="custom-amount" id="custom-amount-wrapper" style="display:none;">
+                    <label for="custom-amount">Custom Amount</label>
+                    <div class="custom-input-group">
+                        <span class="currency-symbol" id="currency-symbol">$</span>
+                        <input type="number" id="custom-amount" min="1" step="1" placeholder="Enter amount">
+                    </div>
+                </div>
+
+                <div class="donor-info">
+                    <h3>Your Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="donor-name">Full Name</label>
+                            <input type="text" id="donor-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="donor-email">Email Address</label>
+                            <input type="email" id="donor-email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="donor-message">Message (Optional)</label>
+                        <textarea id="donor-message" rows="3" placeholder="Leave a message of support..."></textarea>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary btn-lg btn-full" id="donate-btn">
+                    Donate <span id="donate-btn-amount"></span>
+                </button>
+
+                <p class="donate-note">
+                    Secure donation processing. You will be redirected to complete your payment.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="section" id="impact">
+        <div class="container">
+            <h2 class="section-title">Your Impact</h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-number" data-count="1250">0</div>
+                    <div class="impact-label">People Helped</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number" data-count="48">0</div>
+                    <div class="impact-label">Communities Served</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number" data-count="150000">0</div>
+                    <div class="impact-label">Dollars Raised</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number" data-count="95">0</div>
+                    <div class="impact-label">Programs Funded</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-alt" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Donors Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"This organization has made it so easy to give back. Knowing that my contribution directly impacts lives gives me confidence in every donation."</p>
+                    <div class="testimonial-author">— Sarah M.</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I've been a monthly donor for two years. The transparency and regular updates about how funds are used keep me inspired to continue giving."</p>
+                    <div class="testimonial-author">— James R.</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"A small donation can go a long way. I've seen firsthand the difference this organization makes in communities."</p>
+                    <div class="testimonial-author">— Maria L.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 id="footer-org-name">WinServe Organization</h3>
+                    <p id="footer-description">Making a difference, one community at a time.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p id="footer-email">contact@yourdomain.com</p>
+                    <p id="footer-phone"></p>
+                    <p id="footer-address"></p>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links" id="social-links">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                        <li><a href="#impact">Our Impact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="footer-year"></span> <span id="footer-copyright-name">WinServe Organization</span>. All rights reserved.</p>
+                <p class="powered-by">Powered by <strong>WinServe</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
